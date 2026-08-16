@@ -1,0 +1,27 @@
+{
+  "name": "bpmn2xlsx",
+  "version": "1.0.0",
+  "description": "Liest eine BPMN-Datei (Camunda-Export) und gibt die Prozessschritte mit Rollen, Dokumentation und Textannotationen als Excel-Datei aus.",
+  "license": "MIT",
+  "author": "Managentis GmbH (https://managentis.com)",
+  "homepage": "https://github.com/mensch-aufgabe-technik/bpmn2XLSX",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mensch-aufgabe-technik/bpmn2XLSX.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mensch-aufgabe-technik/bpmn2XLSX/issues"
+  },
+  "keywords": ["bpmn", "camunda", "xlsx", "excel", "process", "documentation"],
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "bin": { "bpmn2xlsx": "bpmn2xlsx.mjs" },
+  "scripts": {
+    "start": "node bpmn2xlsx.mjs",
+    "example": "node bpmn2xlsx.mjs examples/beispiel-prozess.bpmn"
+  },
+  "dependencies": {
+    "bpmn-moddle": "^10.0.0",
+    "write-excel-file": "^4.0.7"
+  }
+}

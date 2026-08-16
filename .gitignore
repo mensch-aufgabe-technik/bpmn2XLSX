@@ -1,0 +1,18 @@
+node_modules/
+output_xlsx/
+.npm
+logs
+*.log
+.DS_Store
+.DS_STORE
+.claude/
+
+# Eingabedateien bleiben lokal
+input_bpmn/
+
+# Beispiele werden bewusst mitgeliefert
+!examples/*.bpmn
+
+# Lokale Arbeitsdatei, nicht veröffentlichen
+CLAUDE.md
+CLAUDE.MD
