@@ -75,7 +75,16 @@ Implementierungsdetails, Exit-Codes und die Eigenheiten des Camunda-8-Exports st
 Die Spalten der Ausgabe sind zugleich die Platzhalter, die
 [xlsx2PPTX](https://github.com/mensch-aufgabe-technik/xlsx2PPTX) erwartet. Beide Werkzeuge
 zusammen ergeben die Kette **BPMN → Excel → Foliensatz**: aus dem Prozessmodell wird eine
-bebilderte Arbeitsanweisung, ohne dass jemand Inhalte abtippt.
+Arbeitsanweisung Schritt für Schritt, ohne dass jemand Inhalte abtippt.
+
+xlsx2PPTX liefert genau den hier erzeugten Beispielprozess als fertiges Beispiel mit, samt
+passendem Folien-Template:
+
+```bash
+node bpmn2xlsx.mjs examples/beispiel-prozess.bpmn
+node ../xlsx2PPTX/xlsx2PPTX.js output_xlsx/beispiel-prozess.xlsx \
+     ../xlsx2PPTX/examples/beispiel-prozess-template.pptx
+```
 
 ## Abhängigkeiten
 
