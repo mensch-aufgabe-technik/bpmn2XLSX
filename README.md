@@ -9,7 +9,7 @@ ein anderes System. Das Diagramm bleibt die Quelle, die Tabelle ist das Arbeitsm
 
 ## Voraussetzungen
 
-Node.js ≥ 18. Zur Laufzeit ist kein Netzwerkzugriff nötig.
+Node.js ≥ 20.12. Zur Laufzeit ist kein Netzwerkzugriff nötig.
 
 ## Installation
 

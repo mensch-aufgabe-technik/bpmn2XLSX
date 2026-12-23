@@ -1,6 +1,6 @@
 # AGENTS.md – bpmn2XLSX
 
-Kommandozeilenwerkzeug, das eine BPMN-Datei als Excel-Tabelle ausgibt, Node.js ab Version 18. Bedienung und Grenzen stehen in der [README.md](README.md), technische Details in [docs/TECHNIK.md](docs/TECHNIK.md).
+Kommandozeilenwerkzeug, das eine BPMN-Datei als Excel-Tabelle ausgibt, Node.js ab Version 20.12. Bedienung und Grenzen stehen in der [README.md](README.md), technische Details in [docs/TECHNIK.md](docs/TECHNIK.md).
 
 ## Befehle
 

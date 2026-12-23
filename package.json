@@ -14,7 +14,7 @@
   },
   "keywords": ["bpmn", "camunda", "xlsx", "excel", "process", "documentation"],
   "type": "module",
-  "engines": { "node": ">=18" },
+  "engines": { "node": ">=20.12" },
   "bin": { "bpmn2xlsx": "bpmn2xlsx.mjs" },
   "scripts": {
     "start": "node bpmn2xlsx.mjs",
